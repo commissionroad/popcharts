@@ -1,6 +1,6 @@
 # Flake report
 
-Window 2026-11-17T01:28:08Z → 2026-11-24T01:28:08Z; generated 2026-11-24T01:28:08Z.
+Window 2026-11-24T04:25:20Z → 2026-12-01T04:25:20Z; generated 2026-12-01T04:25:20Z.
 
 | Workflow | Completed runs | Failures | Failure % | Rerun-passes | Flake % | >5% threshold |
 | --- | --- | --- | --- | --- | --- | --- |
