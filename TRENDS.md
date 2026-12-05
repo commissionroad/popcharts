@@ -9,6 +9,7 @@ Scheduled full-stack lifecycle run (ADR 0017 Track C). Newest first; the result 
 
 | Date | Commit | Result | Chain smoke | Lifecycle scenarios | Chain-backed e2e | UI journeys |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 | `f7afc91` | [✗ fail](https://github.com/commissionroad/popcharts/actions/runs/47549386102) | ✗ | ✗ | ✓ | ✗ |
 | 2026-12-04 | `f7afc91` | [✗ fail](https://github.com/commissionroad/popcharts/actions/runs/47389604083) | ✗ | ✗ | ✓ | ✗ |
 | 2026-12-03 | `f7afc91` | [✗ fail](https://github.com/commissionroad/popcharts/actions/runs/47090976338) | ✗ | ✗ | ✓ | ✗ |
 | 2026-12-02 | `f7afc91` | [✗ fail](https://github.com/commissionroad/popcharts/actions/runs/46824993111) | ✗ | ✗ | ✓ | ✗ |
@@ -38,7 +39,6 @@ Scheduled full-stack lifecycle run (ADR 0017 Track C). Newest first; the result 
 | 2026-11-07 | `f7afc91` | [✗ fail](https://github.com/commissionroad/popcharts/actions/runs/42386111790) | ✗ | ✗ | ✓ | ✗ |
 | 2026-11-06 | `f7afc91` | [✗ fail](https://github.com/commissionroad/popcharts/actions/runs/42253508791) | ✗ | ✗ | ✓ | ✗ |
 | 2026-11-05 | `f7afc91` | [✗ fail](https://github.com/commissionroad/popcharts/actions/runs/42070798768) | ✗ | ✗ | ✓ | ✗ |
-| 2026-11-04 | `f7afc91` | [✗ fail](https://github.com/commissionroad/popcharts/actions/runs/41871077833) | ✗ | ✗ | ✓ | ✗ |
 
 ## App
 
