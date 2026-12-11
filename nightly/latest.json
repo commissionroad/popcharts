@@ -1,16 +1,16 @@
 {
   "version": 1,
   "run": {
-    "runId": "48434390693",
-    "ts": "2026-12-10T00:28:13Z",
+    "runId": "48696875966",
+    "ts": "2026-12-11T02:53:37Z",
     "commit": "f7afc9163d556a0a6adf014cf9ca8e04d5cca349",
-    "runUrl": "https://github.com/commissionroad/popcharts/actions/runs/48434390693",
+    "runUrl": "https://github.com/commissionroad/popcharts/actions/runs/48696875966",
     "conclusion": "failed",
     "suites": {
       "smoke": "failure",
       "scenarios": "failure",
       "chainE2e": "success",
-      "terminal": "failure"
+      "terminal": "success"
     }
   }
 }
